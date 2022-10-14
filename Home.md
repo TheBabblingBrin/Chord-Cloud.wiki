@@ -9,23 +9,21 @@ chordCloud is a full stack application replicating the style and functionality o
 
 ***
 
-API DOCUMENTATION
+[API-DOCUMENTATION](https://github.com/TheBabblingBrin/Chord-Cloud/wiki/API-DOCUMENTATION)
 
 Documentation of the API routes used to make requests to the database.
 
 
 ***
 
-DATABASE SCHEMA
 
+[DATABASE-SCHEMA](https://github.com/TheBabblingBrin/Chord-Cloud/wiki/DATABASE-SCHEMA)
 SQLite3 database schema
 
 ***
-FEATURE LIST
-List of functional and planned features for chordCloud
+[FEATURE-LIST](https://github.com/TheBabblingBrin/Chord-Cloud/wiki/FEATURE-LIST)List of functional and planned features for chordCloud
 
 ***
-REDUX STORE SHAPE
-Pseudo code illustrating the state of the chordCloud Redux store for current features.
+[REDUX-STORE-SHAPE](https://github.com/TheBabblingBrin/Chord-Cloud/wiki/REDUX-STORE-SHAPE)Pseudo code illustrating the state of the chordCloud Redux store for current features.
 
 ***
