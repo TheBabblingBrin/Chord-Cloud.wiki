@@ -1,1 +1,1 @@
-![soundcloud-dbdiagram](./assets/images/soundcloud_dbdiagram.png)
+![chordCloud DB Schema](https://i.postimg.cc/C17ctg1F/soundcloud-dbdiagram.png)
