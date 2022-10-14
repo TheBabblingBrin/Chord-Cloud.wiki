@@ -1,3 +1,4 @@
+``` js
 store = {
     session:{},
     Songs: {
@@ -82,3 +83,4 @@ store = {
         }
     }
 }
+```
